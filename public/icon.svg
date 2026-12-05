@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#2563EB" />
+  <!-- Subtle architectural paper fold crease -->
+  <path d="M128 112H316L384 180V400C384 413.255 373.255 424 360 424H128C114.745 424 104 413.255 104 400V136C104 122.745 114.745 112 128 112Z" fill="#FFFFFF" />
+  <!-- Origami corner fold -->
+  <path d="M316 112V164C316 172.837 323.163 180 332 180H384L316 112Z" fill="#DBEAFE" />
+  <!-- Origami Paper-Pencil / Nib silhouette cut into sapphire -->
+  <path d="M294 218L192 320L178 362L220 348L322 246L294 218Z" fill="#2563EB" />
+  <path d="M294 218L308 204C315.732 196.268 328.268 196.268 336 204L340 208C347.732 215.732 347.732 228.268 340 236L322 246L294 218Z" fill="#1D4ED8" />
+  <path d="M192 320L220 348L178 362L192 320Z" fill="#1E40AF" />
+  <!-- MIVRA 3-pixel sapphire/white particle motif -->
+  <rect x="348" y="340" width="16" height="16" rx="2" fill="#2563EB" />
+  <rect x="372" y="316" width="12" height="12" rx="2" fill="#60A5FA" />
+  <rect x="394" y="130" width="16" height="16" rx="2" fill="#FFFFFF" fill-opacity="0.92" />
+  <rect x="418" y="106" width="12" height="12" rx="2" fill="#FFFFFF" fill-opacity="0.65" />
+</svg>

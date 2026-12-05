@@ -1,0 +1,8 @@
+{
+  "name": "Remix 2.5 Qalami (قلمي)",
+  "description": "Minimalist local-first bilingual (Arabic RTL \u0026 English LTR) writing studio and note-taking PWA from the MIVRA ecosystem, crafted for authors and students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

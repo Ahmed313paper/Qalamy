@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.qalamy.twa",
+        "sha256_cert_fingerprints": ["80:D1:86:C1:5F:A5:82:E3:37:C7:5C:85:21:3D:77:CE:FA:4B:81:59:8A:78:A5:EC:29:E2:6B:2B:B6:33:AF:A8"]
+      }
+    }]
