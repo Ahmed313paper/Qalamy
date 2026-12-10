@@ -48,6 +48,11 @@ import {
   saveCustomFontToIdb,
 } from './utils/fontStorage';
 import { applyAntiAutofillToSubtree } from './utils/autofillGuard';
+import {
+  isSelectionAllowedTarget,
+  shouldBlockShellContextMenu,
+  type SelectionNodeLike,
+} from './utils/selectionGuard';
 import { NavigationShell } from './components/NavigationShell';
 import { LaunchSplash } from './components/LaunchSplash';
 import { PapersView } from './components/PapersView';
@@ -223,6 +228,26 @@ function AppContent() {
     });
     observer.observe(document.body, { childList: true, subtree: true });
     return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (typeof document === 'undefined') return;
+    const handleContextMenu = (e: MouseEvent) => {
+      if (shouldBlockShellContextMenu(e.target as SelectionNodeLike | null)) {
+        e.preventDefault();
+      }
+    };
+    const handleSelectStart = (e: Event) => {
+      if (!isSelectionAllowedTarget(e.target as SelectionNodeLike | null)) {
+        e.preventDefault();
+      }
+    };
+    document.addEventListener('contextmenu', handleContextMenu);
+    document.addEventListener('selectstart', handleSelectStart);
+    return () => {
+      document.removeEventListener('contextmenu', handleContextMenu);
+      document.removeEventListener('selectstart', handleSelectStart);
+    };
   }, []);
 
   useEffect(() => {
