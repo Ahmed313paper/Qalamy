@@ -149,7 +149,7 @@ export function buildMergedPrintHtml(params: {
 </head>
 <body>
   ${sectionsHtml}
-  <div class="footer-mark">Qalami (قلمي) — MIVRA</div>
+  <div class="footer-mark">Qalami (قلمي) — MIRVA</div>
 </body>
 </html>`;
 }

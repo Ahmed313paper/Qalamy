@@ -15,7 +15,7 @@ test('countWords handles mixed Arabic and English prose cleanly', () => {
   assert.equal(countWords(''), 0);
   assert.equal(countWords('   '), 0);
   assert.equal(countWords('مرحباً بكم في قلمي'), 4);
-  assert.equal(countWords('Hello world من MIVRA — 2026'), 5);
+  assert.equal(countWords('Hello world من MIRVA — 2026'), 5);
 });
 
 test('getSmartPaperTitle avoids untitled clutter by using first ~6 words', () => {

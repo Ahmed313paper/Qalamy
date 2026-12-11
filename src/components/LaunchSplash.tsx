@@ -62,7 +62,7 @@ export const LaunchSplash: React.FC<LaunchSplashProps> = ({
       style={{ backgroundColor }}
     >
       <div className="relative flex flex-col items-center">
-        {/* 112x112 Origami Paper-Folded Pencil Vector + MIVRA Pixel Particles */}
+        {/* 112x112 Origami Paper-Folded Pencil Vector + MIRVA Pixel Particles */}
         <svg
           width="112"
           height="112"
@@ -154,7 +154,7 @@ export const LaunchSplash: React.FC<LaunchSplashProps> = ({
             />
           </g>
 
-          {/* MIVRA Pixel Particles (Phase 2: 750ms - 1250ms) */}
+          {/* MIRVA Pixel Particles (Phase 2: 750ms - 1250ms) */}
           {PIXEL_PARTICLES.map((p) => (
             <rect
               key={p.id}

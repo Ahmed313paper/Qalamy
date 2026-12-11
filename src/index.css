@@ -60,7 +60,7 @@ body,
   height: 0;
 }
 
-/* MIVRA RULE 11 — STRICT NON-SELECTABLE UI SHELL */
+/* MIRVA RULE 11 — STRICT NON-SELECTABLE UI SHELL */
 html,
 body,
 #root,
@@ -194,7 +194,7 @@ textarea,
   box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.14);
 }
 
-/* MIVRA 3-pixel sapphire particle burst animation */
+/* MIRVA 3-pixel sapphire particle burst animation */
 @keyframes mivra-px-1 {
   0% {
     opacity: 1;
@@ -245,7 +245,7 @@ textarea,
   }
 }
 
-/* MIVRA Soundscapes 3-Bar Animated Sapphire Equalizer */
+/* MIRVA Soundscapes 3-Bar Animated Sapphire Equalizer */
 @keyframes q-eq-pulse {
   0%, 100% {
     transform: scaleY(0.35);
@@ -286,7 +286,7 @@ textarea,
   }
 }
 
-/* Fluid 60fps MIVRA Transitions & Micro-Animations */
+/* Fluid 60fps MIRVA Transitions & Micro-Animations */
 @keyframes q-tab-in {
   from {
     opacity: 0;
@@ -368,7 +368,7 @@ textarea,
   transform: scale(0.98);
 }
 
-/* 1.5-second LaunchSplash Origami Paper-Fold Pencil & MIVRA Pixel Particles */
+/* 1.5-second LaunchSplash Origami Paper-Fold Pencil & MIRVA Pixel Particles */
 @keyframes q-splash-facet-fold {
   0% {
     opacity: 0;

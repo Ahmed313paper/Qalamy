@@ -63,20 +63,20 @@ test('allows selection inside contentEditable and .qalami-prose including text n
   assert.equal(isSelectionAllowedTarget(proseImg), false);
 });
 
-test('blocks selection & shell context menu on UI cards, stats, headers, settings rows, and MIVRA footer', () => {
+test('blocks selection & shell context menu on UI cards, stats, headers, settings rows, and MIRVA footer', () => {
   const root = makeEl('DIV', { attrs: { id: 'root' } });
   const header = makeEl('HEADER', { parentElement: root });
   const card = makeEl('BUTTON', { parentElement: root });
   const statCounter = makeEl('SPAN', { parentElement: card });
   const footer = makeEl('FOOTER', { parentElement: root });
-  const mivraLogo = makeEl('IMG', { parentElement: footer });
+  const mirvaLogo = makeEl('IMG', { parentElement: footer });
   const textInFooter: SelectionNodeLike = { nodeType: 3, parentElement: footer };
 
   assert.equal(shouldBlockShellContextMenu(header), true);
   assert.equal(shouldBlockShellContextMenu(card), true);
   assert.equal(shouldBlockShellContextMenu(statCounter), true);
   assert.equal(shouldBlockShellContextMenu(footer), true);
-  assert.equal(shouldBlockShellContextMenu(mivraLogo), true);
+  assert.equal(shouldBlockShellContextMenu(mirvaLogo), true);
   assert.equal(shouldBlockShellContextMenu(textInFooter), true);
   assert.equal(shouldBlockShellContextMenu(null), true);
 

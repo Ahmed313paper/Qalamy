@@ -150,7 +150,7 @@ export function printPaperAsPdf(params: {
 <body>
   ${safeTitle ? `<h1 class="doc-title">${safeTitle}</h1>` : ''}
   <article>${safeHtml}</article>
-  <div class="footer-mark">Qalami (قلمي) — MIVRA</div>
+  <div class="footer-mark">Qalami (قلمي) — MIRVA</div>
 </body>
 </html>`);
   doc.close();
@@ -222,7 +222,7 @@ export async function generateQuoteCardPng(params: {
   ctx.fill();
   ctx.restore();
 
-  // Sapphire MIVRA 3-pixel accent
+  // Sapphire MIRVA 3-pixel accent
   ctx.fillStyle = '#2563EB';
   ctx.fillRect(pad + 56, pad + 56, 14, 14);
   ctx.fillStyle = '#3B82F6';
@@ -278,8 +278,8 @@ export async function generateQuoteCardPng(params: {
   const titleLabel = params.paperTitle.trim()
     ? params.paperTitle.trim()
     : params.lang === 'ar'
-      ? 'قلمي — MIVRA'
-      : 'Qalami — MIVRA';
+      ? 'قلمي — MIRVA'
+      : 'Qalami — MIRVA';
   ctx.fillText(titleLabel, footerX, pad + cardH - 64);
 
   // Official Sapphire Blue Wordmark Badge

@@ -8,7 +8,7 @@
   <path d="M294 218L192 320L178 362L220 348L322 246L294 218Z" fill="#2563EB" />
   <path d="M294 218L308 204C315.732 196.268 328.268 196.268 336 204L340 208C347.732 215.732 347.732 228.268 340 236L322 246L294 218Z" fill="#1D4ED8" />
   <path d="M192 320L220 348L178 362L192 320Z" fill="#1E40AF" />
-  <!-- MIVRA 3-pixel sapphire/white particle motif -->
+  <!-- MIRVA 3-pixel sapphire/white particle motif -->
   <rect x="348" y="340" width="16" height="16" rx="2" fill="#2563EB" />
   <rect x="372" y="316" width="12" height="12" rx="2" fill="#60A5FA" />
   <rect x="394" y="130" width="16" height="16" rx="2" fill="#FFFFFF" fill-opacity="0.92" />

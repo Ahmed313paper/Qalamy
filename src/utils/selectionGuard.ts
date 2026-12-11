@@ -52,11 +52,11 @@ function isProseEditorContainer(el: SelectionNodeLike): boolean {
 }
 
 /**
- * MIVRA Rule 11:
+ * MIRVA Rule 11:
  * Selection & native text callouts are strictly allowed ONLY inside text inputs,
  * textareas, contentEditable editors, and `.qalami-prose` text nodes/elements
  * (excluding embedded images). All UI shell cards, headers, stats counters,
- * settings rows, and the MIVRA footer card remain strictly non-selectable.
+ * settings rows, and the MIRVA footer card remain strictly non-selectable.
  */
 export function isSelectionAllowedTarget(
   target: SelectionNodeLike | null | undefined

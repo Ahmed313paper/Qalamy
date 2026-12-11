@@ -723,7 +723,7 @@ export const StudioView: React.FC<StudioViewProps> = ({
         </div>
       </div>
 
-      {/* Official MIVRA Developer Footer Card */}
+      {/* Official MIRVA Developer Footer Card */}
       <footer
         className="rounded-2xl p-5"
         style={{
@@ -755,8 +755,8 @@ export const StudioView: React.FC<StudioViewProps> = ({
 
         <div className="mt-6 flex justify-center">
           <img
-            src="/mivra-logo-blue.png"
-            alt="MIVRA"
+            src="/mirva-logo-blue.png"
+            alt="MIRVA"
             className="h-16 w-auto object-contain select-none"
             style={{
               filter: isDarkTheme ? 'none' : 'invert(1) hue-rotate(180deg)',

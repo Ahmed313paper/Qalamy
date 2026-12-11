@@ -1542,7 +1542,7 @@ export const NotebooksView: React.FC<NotebooksViewProps> = ({
                     </span>
                   </div>
 
-                  {/* Inner rounded progress bar matching MIVRA aesthetic */}
+                  {/* Inner rounded progress bar matching MIRVA aesthetic */}
                   <div
                     className="h-1.5 w-full rounded-full overflow-hidden"
                     style={{ backgroundColor: 'var(--q-bg)' }}

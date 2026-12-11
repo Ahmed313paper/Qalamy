@@ -3,7 +3,7 @@ import type { Language, NotebookAccent, PaperPattern, TaskPriority, ThemeId, Too
 export const TRANSLATIONS = {
   ar: {
     appName: 'قلمي',
-    appBrandSubtitle: 'منظومة MIVRA',
+    appBrandSubtitle: 'منظومة MIRVA',
     tabs: {
       papers: 'الأوراق',
       notebooks: 'الدفاتر',
@@ -274,7 +274,7 @@ export const TRANSLATIONS = {
       accBackupTrash: 'النسخ الاحتياطي وسلة المهملات',
       accUpdatesAbout: 'التحديثات وحول قلمي',
       localStorageSubtitle: 'تخزين محلي 100%',
-      versionSubtitle: 'الإصدار V1.5 • منظومة MIVRA',
+      versionSubtitle: 'الإصدار V1.5 • منظومة MIRVA',
       weeklyWordsLabel: 'كلمة هذا الأسبوع',
       checkUpdates: 'التحقق من التحديثات',
       checkingUpdates: 'جاري التحقق وتحديث الذاكرة المؤقتة...',
@@ -306,8 +306,8 @@ export const TRANSLATIONS = {
       backupError: 'تعذّر قراءة ملف النسخة الاحتياطية.',
       installApp: 'تثبيت قلمي كتطبيق (PWA)',
       installAppIOS: 'تثبيت على iPhone / iPad',
-      footer: 'Qalami V1.5 — من منظومة MIVRA • خصوصية محلية 100%',
-      developerDesc: 'من تطوير MIVRA (ميرفا) — استوديو كتابة وتدوين محلي بالكامل بدون سحابة أو تتبع.',
+      footer: 'Qalami V1.5 — من منظومة MIRVA • خصوصية محلية 100%',
+      developerDesc: 'من تطوير MIRVA (ميرفا) — استوديو كتابة وتدوين محلي بالكامل بدون سحابة أو تتبع.',
       invalidFontError: 'ملف الخط غير صالح أو يتجاوز الحد المسموح (10 ميجابايت).',
     },
     fontsManager: {
@@ -474,7 +474,7 @@ export const TRANSLATIONS = {
       exportMd: 'تنزيل Markdown (.md)',
       exportTxt: 'تنزيل نص عادي (.txt)',
       quoteCardTitle: 'بطاقة اقتباس (PNG)',
-      quoteCardHint: 'اختر نصاً من الورقة أو عدّل الاقتباس أدناه لتوليد بطاقة بتصميم MIVRA',
+      quoteCardHint: 'اختر نصاً من الورقة أو عدّل الاقتباس أدناه لتوليد بطاقة بتصميم MIRVA',
       downloadQuotePng: 'تنزيل بطاقة الاقتباس PNG',
       audioTitle: 'أصوات التركيز الهادئة',
       audioRain: 'مطر خفيف',
@@ -505,7 +505,7 @@ export const TRANSLATIONS = {
     } as Record<ThemeId, string>,
     accents: {
       sapphire: 'أزرق كهربائي',
-      emerald: 'زمردي MIVRA',
+      emerald: 'زمردي MIRVA',
       gold: 'ذهبي شمسي',
       crimson: 'قرمزي وردي',
       bronze: 'برونزي دافئ',
@@ -560,7 +560,7 @@ export const TRANSLATIONS = {
     } as Record<ToolbarToolId, string>,
     savedConfirmationBadge: 'تم الحفظ محلياً ✓',
     soundscapes: {
-      title: 'أجواء MIVRA الصوتية',
+      title: 'أجواء MIRVA الصوتية',
       subtitle: 'امزج أصوات الطبيعة ومقاطعك المحلية لتركيز عميق',
       openMixer: 'فتح استوديو الصوت',
       playQuick: 'تشغيل الأجواء',
@@ -637,7 +637,7 @@ export const TRANSLATIONS = {
   },
   en: {
     appName: 'Qalami',
-    appBrandSubtitle: 'MIVRA Ecosystem',
+    appBrandSubtitle: 'MIRVA Ecosystem',
     tabs: {
       papers: 'Papers',
       notebooks: 'Notebooks',
@@ -699,7 +699,7 @@ export const TRANSLATIONS = {
       movedManyToTrashAlt: 'papers to Trash',
     },
     batchExport: {
-      title: 'MIVRA Batch Export Studio',
+      title: 'MIRVA Batch Export Studio',
       subtitleSuffix: 'selected papers ready for offline export',
       subtitleSingle: '1 paper selected',
       modeMergedTitle: 'Merged Single Document',
@@ -908,7 +908,7 @@ export const TRANSLATIONS = {
       accBackupTrash: 'Backup & Trash',
       accUpdatesAbout: 'Updates & About Qalami',
       localStorageSubtitle: '100% Local Storage',
-      versionSubtitle: 'Version V1.5 • MIVRA Ecosystem',
+      versionSubtitle: 'Version V1.5 • MIRVA Ecosystem',
       weeklyWordsLabel: 'words this week',
       checkUpdates: 'Check for Updates',
       checkingUpdates: 'Checking & refreshing app cache...',
@@ -940,8 +940,8 @@ export const TRANSLATIONS = {
       backupError: 'Could not parse backup file.',
       installApp: 'Install Qalami PWA',
       installAppIOS: 'Install on iPhone / iPad',
-      footer: 'Qalami V1.5 — MIVRA Ecosystem • 100% Local Privacy',
-      developerDesc: 'Developed by MIVRA — 100% local-first writing studio with zero cloud or tracking.',
+      footer: 'Qalami V1.5 — MIRVA Ecosystem • 100% Local Privacy',
+      developerDesc: 'Developed by MIRVA — 100% local-first writing studio with zero cloud or tracking.',
       invalidFontError: 'Invalid font file or exceeds the 10 MB limit.',
     },
     fontsManager: {
@@ -1108,7 +1108,7 @@ export const TRANSLATIONS = {
       exportMd: 'Download Markdown (.md)',
       exportTxt: 'Download Plain Text (.txt)',
       quoteCardTitle: 'Quote Card (PNG)',
-      quoteCardHint: 'Select text or edit the excerpt below to generate a MIVRA quote card',
+      quoteCardHint: 'Select text or edit the excerpt below to generate a MIRVA quote card',
       downloadQuotePng: 'Download Quote Card PNG',
       audioTitle: 'Ambient Focus Audio',
       audioRain: 'Soft Rain',
@@ -1139,7 +1139,7 @@ export const TRANSLATIONS = {
     } as Record<ThemeId, string>,
     accents: {
       sapphire: 'Electric Blue',
-      emerald: 'MIVRA Emerald',
+      emerald: 'MIRVA Emerald',
       gold: 'Solar Gold',
       crimson: 'Crimson Rose',
       bronze: 'Warm Bronze',
@@ -1194,7 +1194,7 @@ export const TRANSLATIONS = {
     } as Record<ToolbarToolId, string>,
     savedConfirmationBadge: 'Saved locally ✓',
     soundscapes: {
-      title: 'MIVRA Soundscapes',
+      title: 'MIRVA Soundscapes',
       subtitle: 'Layer procedural ambience and local tracks for deep focus',
       openMixer: 'Open Sound Mixer',
       playQuick: 'Play Soundscapes',

@@ -306,7 +306,7 @@ export const BatchExportModal: React.FC<BatchExportModalProps> = ({
             </div>
           </div>
 
-          {/* Ready-to-Download MIVRA Download Card */}
+          {/* Ready-to-Download MIRVA Download Card */}
           <div
             data-testid="batch-export-zip-card"
             className="rounded-xl p-3.5 space-y-3"
